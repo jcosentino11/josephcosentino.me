@@ -4,5 +4,7 @@ github.com/jcosentino11/hugo-favicons v0.0.0-20261128173919-f94ef4cc2e12 h1:34AN
 github.com/jcosentino11/hugo-favicons v0.0.0-20261128173919-f94ef4cc2e12/go.mod h1:CFL43EpYRdyPhVXg8035HykDLDays3ea/jXcPe39syo=
 github.com/jcosentino11/hugo-favicons v0.0.0-20261128174304-0fdaa7f459ce h1:/AD9uKqHg7/jl9CZM5MZ4BraIStlTW04VEwHS1l1Apw=
 github.com/jcosentino11/hugo-favicons v0.0.0-20261128174304-0fdaa7f459ce/go.mod h1:CFL43EpYRdyPhVXg8035HykDLDays3ea/jXcPe39syo=
+github.com/jcosentino11/hugo-favicons v0.0.0-20261128174413-29bde815f0c1 h1:+BStoR94brStsx7VKcw/wBiP9LcwsufCy+tv6zb2/Lk=
+github.com/jcosentino11/hugo-favicons v0.0.0-20261128174413-29bde815f0c1/go.mod h1:CFL43EpYRdyPhVXg8035HykDLDays3ea/jXcPe39syo=
 github.com/jpanther/congo/v2 v2.14.0 h1:qzd7vjZpSPJkyX27Yl3KT87jvYs2aghIHCHXPSmJtXo=
 github.com/jpanther/congo/v2 v2.14.0/go.mod h1:1S7DRoO1ZYS4YUdFd1LjTkdyjQwsjFWd8TqSfz3Jd+M=
