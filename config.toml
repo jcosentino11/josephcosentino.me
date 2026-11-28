@@ -28,8 +28,6 @@ pluralizeListTitles = false
 [params]
   [params.favicons]
     image = "profile-3.jpg"
-    zoom = 0.5
-    boost = true
   colorScheme = "purple"
   [params.homepage]
     layout = "profile"
