@@ -1,20 +1,20 @@
 {
   "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/0.14.2/.schema/devbox.schema.json",
+  "include": [
+    "github:jcosentino11/devbox-vscode"
+  ],
   "packages": [
     "go@1.24.3",
-    "hugo@0.164.0",
-    "just",
-    "just-lsp@latest"
+    "hugo@0.164.0"
   ],
   "env": {
-    "GOPATH":     "$DEVBOX_PROJECT_ROOT/.go",
+    "GOPATH": "$DEVBOX_PROJECT_ROOT/.go",
     "GOMODCACHE": "$DEVBOX_PROJECT_ROOT/.go/pkg/mod",
-    "GOCACHE":    "$DEVBOX_PROJECT_ROOT/.go/gocache"
+    "GOCACHE": "$DEVBOX_PROJECT_ROOT/.go/gocache"
   },
   "shell": {
     "init_hook": [
-      "hugo mod get",
-      "$DEVBOX_PROJECT_ROOT/.vscode/install-extensions.sh"
+      "hugo mod get"
     ]
   }
 }
