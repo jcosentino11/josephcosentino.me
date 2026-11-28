@@ -26,9 +26,9 @@ pluralizeListTitles = false
     path = "github.com/jpanther/congo/v2"
 
 [params]
+  colorScheme = "purple"
   [params.favicons]
     image = "profile-3.jpg"
-  colorScheme = "purple"
   [params.homepage]
     layout = "profile"
   [params.header]
