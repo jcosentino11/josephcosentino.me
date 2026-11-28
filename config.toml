@@ -21,10 +21,14 @@ pluralizeListTitles = false
 
 [module]
   [[module.imports]]
+    path = "github.com/jcosentino11/hugo-favicons"
+  [[module.imports]]
     path = "github.com/jpanther/congo/v2"
 
 [params]
   colorScheme = "purple"
+  [params.favicons]
+    image = "profile-3.jpg"
   [params.homepage]
     layout = "profile"
   [params.header]
